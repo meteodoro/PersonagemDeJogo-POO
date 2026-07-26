@@ -1,12 +1,33 @@
-# --- C# / .NET ---
-[Bb]in/
-[Oo]bj/
+# ===== Build results =====
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
 
-# --- JetBrains (Rider / IntelliJ / WebStorm) ---
+# ===== Visual Studio / Rider =====
+.vs/
 .idea/
 *.user
+*.suo
 *.userosscache
 *.sln.docstates
 
-# --- Visual Studio ---
-.vs/
+# ===== JetBrains Rider =====
+*.DotSettings.user
+
+# ===== NuGet =====
+*.nupkg
+**/packages/*
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+
+# ===== Arquivos de sistema operacional =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Logs =====
+*.log
